@@ -66,3 +66,24 @@ relative units, not actual financial losses.
 ![Decision Analysis](images/decision-analysis.png)
 
 
+## Data Source and License
+
+Dataset: Default of Credit Card Clients
+
+- Creator: I-Cheng Yeh (2009)
+- Source: UCI Machine Learning Repository
+- DOI: https://doi.org/10.24432/C55S3H
+- License: Creative Commons Attribution 4.0 International
+- License URL: https://creativecommons.org/licenses/by/4.0/
+
+The original dataset was cleaned, transformed and split for
+academic machine learning and business analytics purposes.
+
+The database and prediction outputs are derived from this
+publicly available research dataset.
+
+This project is intended for academic and portfolio
+demonstration purposes, not production lending decisions.
+
+
+
