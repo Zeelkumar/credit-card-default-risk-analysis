@@ -87,3 +87,5 @@ demonstration purposes, not production lending decisions.
 
 
 
+[![Live Dashboard](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://zeelkumar-credit-risk-analysis.streamlit.app/)
+
