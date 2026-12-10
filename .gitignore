@@ -262,3 +262,11 @@ outputs/tables/*_oof.csv
 outputs/tables/*predictions*.csv
 
 
+# Individual-level analytical outputs
+outputs/tables/development_folds.csv
+outputs/tables/shap_tuned_xgboost_sample.csv
+outputs/tables/shap_tuned_xgboost_contributions.csv
+outputs/tables/**/*predictions*.csv
+outputs/tables/**/*_oof.csv
+
+

@@ -1,0 +1,21 @@
+{
+  "model": "Tuned XGBoost",
+  "model_sha256": "b7b7b713825bbe8cfe841a2c1254c5c57ba93efb2e48a219b68311e87d34be96",
+  "model_file": "outputs/models/xgboost_tuned.joblib",
+  "sample_size": 500,
+  "sample_seed": 42,
+  "data": "Development customers",
+  "contribution_units": "Log-odds",
+  "examples": [
+    {
+      "label": "Highest predicted risk",
+      "probability": 0.8786653876304626,
+      "figure": "shap_tuned_xgboost_high.png"
+    },
+    {
+      "label": "Lowest predicted risk",
+      "probability": 0.01714700646698475,
+      "figure": "shap_tuned_xgboost_low.png"
+    }
+  ]
+}

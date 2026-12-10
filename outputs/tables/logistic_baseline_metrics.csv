@@ -1,0 +1,2 @@
+model,split,threshold,accuracy,precision,recall,f1,roc_auc,average_precision,brier,tn,fp,fn,tp
+logistic_baseline,development_oof,0.5,0.82125,0.6812522234080398,0.3607082313053306,0.47167487684729065,0.7706710372037862,0.54434253243919,0.1357834934318525,17795,896,3394,1915
