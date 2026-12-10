@@ -119,3 +119,23 @@ demonstration purposes, not production lending decisions.
 
 Access the interactive dashboard:
 https://zeelkumar-credit-risk-analysis.streamlit.app/
+
+
+
+## Featured Projects
+
+### Credit Card Default Risk Analysis
+
+An end-to-end Master's capstone project combining SQL,
+Python, Machine Learning and Explainable AI.
+
+**Project highlights:**
+- Analysis of 30,000 credit card customer records
+- SQL and SQLite database integration
+- XGBoost model with ROC-AUC of 0.7796
+- Interactive Streamlit dashboard
+- Classification threshold and business cost analysis
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/credit-card-default-risk-analysis)
+
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit)](https://zeelkumar-credit-risk-analysis.streamlit.app/)
