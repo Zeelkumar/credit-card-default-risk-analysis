@@ -86,6 +86,36 @@ This project is intended for academic and portfolio
 demonstration purposes, not production lending decisions.
 
 
-
 [![Live Dashboard](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://zeelkumar-credit-risk-analysis.streamlit.app/)
 
+
+## Run the Dashboard Locally
+
+### Prerequisites
+- Python 3.11
+- Git
+
+### Installation
+
+1. Clone the repository:
+   git clone https://github.com/Zeelkumar/credit-card-default-risk-analysis.git
+
+2. Navigate to the project:
+   cd credit-card-default-risk-analysis
+
+3. Create a virtual environment:
+   python3.11 -m venv .venv
+
+4. Activate the virtual environment (macOS/Linux):
+   source .venv/bin/activate
+
+5. Install dependencies:
+   pip install -r requirements.txt
+
+6. Launch the dashboard:
+   python -m streamlit run dashboard/app.py
+
+## Live Application
+
+Access the interactive dashboard:
+https://zeelkumar-credit-risk-analysis.streamlit.app/
