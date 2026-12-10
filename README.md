@@ -1,127 +1,68 @@
-# Credit Card Default Risk Analysis
+﻿# Predicting Credit Card Default Risk Using Machine Learning and Explainable AI
+DAMO 699 Capstone
 
-### Machine Learning | Explainable AI | SQL | Business Intelligence
+**Research question:** How accurately can machine learning models predict credit card default, and which factors contribute most to default risk?
 
-An end-to-end credit risk analytics project developed as part of
-the Master of Data Analytics capstone at the University of
-Niagara Falls Canada.
+**Data:** Default of Credit Card Clients, UCI Machine Learning Repository (Yeh & Lien, 2009)
 
-## Project Overview
+## Folders
+- data/raw: original dataset (never edited)
+- data/processed: cleaned data and shared train/test split
+- notebooks: analysis and modelling notebooks
+- outputs: charts (figures) and result tables
+- dashboard: Streamlit app
+- report: report section drafts
+- src: shared Python code used by all members
 
-This project investigates how machine learning can predict
-credit card default risk and how analytical insights can
-support financial decision-making.
+## Team rules
+1. Everyone uses the same cleaned data and the same train/test split (80/20, stratified, random_state = 42).
+2. The test set stays untouched until model choices are final.
+3. Work on your own branch and merge into main through a pull request.
 
-The project combines data preparation, exploratory analysis,
-predictive modeling, explainable AI, SQL-based analytics and
-interactive dashboard development.
 
-## Business Objectives
+## Run the integrated dashboard on Windows
 
-- Identify factors associated with credit card default.
-- Compare machine learning models for risk prediction.
-- Evaluate classification thresholds and business trade-offs.
-- Improve model interpretability using SHAP.
-- Present analytical insights through an interactive dashboard.
+Run these commands from the project root in PowerShell:
 
-## Dataset
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m src.build_database
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py
+```
 
-Source: UCI Machine Learning Repository
-Default of Credit Card Clients (Yeh & Lien, 2009).
+If the project environment already exists, skip the first command.
 
-- Total records: 30,000
-- Development records: 24,000
-- Held-out test records: 6,000
-- Development default rate: 22.12%
-- Train/test split: 80/20, stratified
+The dashboard contains:
+- Data Overview: SQL summaries of development customers.
+- Model Performance: comparison of five model versions.
+- Explainability: saved TreeSHAP charts for initial XGBoost.
+- Decision Analysis: hypothetical error costs, cutoff exploration, and group comparisons.
 
-## Technologies Used
+The SQLite database is generated locally and excluded from Git.
+Rebuild it after changes to the cleaned data or split assignments.
 
-- Python
-- SQL and SQLite
-- Pandas and NumPy
-- Scikit-learn
-- XGBoost
-- SHAP
-- Streamlit
-- Matplotlib and Plotly
-- Git and GitHub
+The explanation charts and metadata are included in the repository.
+To regenerate them, run notebooks/xgboost_shap.ipynb, including its
+export cell, using the project Python environment.
 
-## Project Workflow
+These dashboard results describe development data. The SHAP tab
+explains initial XGBoost, not tuned XGBoost. Costs are hypothetical
+relative units, not actual financial losses.
 
-1. Data preparation and validation
-2. Exploratory data analysis
-3. SQL database development
-4. Machine learning model development
-5. Model tuning and evaluation
-6. Explainable AI analysis
-7. Threshold and decision analysis
-8. Dashboard integration
 
-## Final Model Results
+## Dashboard Preview
 
-The team's selected model was tuned XGBoost.
+### Data Overview
+![Data Overview](images/data-overview.png)
 
-| Metric | Threshold 0.50 | Threshold 0.18 |
-|---|---:|---:|
-| Accuracy | 81.88% | 70.47% |
-| Precision | 66.81% | 40.34% |
-| Recall | 35.95% | 70.01% |
-| F1 Score | 46.74% | 51.18% |
-| ROC-AUC | 0.7796 | 0.7796 |
+### Model Performance
+![Model Performance](images/model-performance.png)
 
-The lower classification threshold improved default detection
-while increasing false positives, demonstrating the trade-off
-between predictive performance and business objectives.
+### Explainability
+![Explainability](images/explainability.png)
 
-## My Individual Contributions
+### Decision Analysis
+![Decision Analysis](images/decision-analysis.png)
 
-As Member 5 of the capstone team, my responsibilities included:
 
-- Developing the SQLite database integration.
-- Implementing data validation and integrity checks.
-- Preserving consistent training and testing assignments.
-- Creating SQL queries for customer and repayment analysis.
-- Developing the SQL-backed Data Overview dashboard.
-- Integrating model evaluation, explainability and decision
-  analysis into the Streamlit application.
-- Supporting project documentation, reproducibility and
-  collaborative development through GitHub.
-
-## Interactive Dashboard
-
-The integrated dashboard contains four analytical sections:
-
-1. Data Overview
-2. Model Performance
-3. Explainability
-4. Decision Analysis
-
-Dashboard screenshots and supporting documentation will be
-added after the portfolio files are reviewed.
-
-## Limitations
-
-- The dataset represents Taiwanese bank customers in 2005.
-- Findings should not be interpreted as current Canadian
-  credit risk estimates.
-- Financial error costs are hypothetical.
-- Observed relationships do not establish causation.
-- The dashboard's original explainability section uses
-  initial XGBoost development results, rather than the
-  final tuned model's held-out test results.
-
-## Project Acknowledgment
-
-This was a collaborative academic capstone project.
-
-The overall model results represent the team's work.
-My individual contributions are identified above.
-
-## Author
-
-Zeelkumar Patel
-
-Master of Data Analytics - Coursework Completed
-
-[LinkedIn](https://www.linkedin.com/in/zeelkumar-patel-zp11113138/)
